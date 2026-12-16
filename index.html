@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>바이셀TV 카페 바로가기</title>
+<script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.1/kakao.min.js"></script>
+<style>
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #f5f5f5;
+  padding: 60px 20px;
+}
+button, a {
+  display: block;
+  width: 260px;
+  max-width: 90%;
+  margin: 20px auto;
+  padding: 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+button {
+  background: #FEE500;
+  color: #191919;
+}
+a {
+  background: #03C75A;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<h1>바이셀TV</h1>
+<p>바이셀TV 회원 커뮤니티</p>
+
+<a href="https://cafe.naver.com/stronggold">
+  네이버 카페 바로가기
+</a>
+
+<button onclick="shareKakao()">
+  카카오톡으로 공유하기
+</button>
+
+<script>
+Kakao.init('5a31db8e95d9768b8330b1a15789d266');
+
+function shareKakao() {
+  Kakao.Share.sendCustom({
+    templateId: 140057,
+    templateArgs: {}
+  });
+}
+</script>
+
+</body>
+</html>
